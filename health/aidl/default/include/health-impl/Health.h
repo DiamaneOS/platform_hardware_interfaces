@@ -75,6 +75,7 @@ class Health : public BnHealth, public HalHealthLoopCallback {
     ndk::ScopedAStatus getHingeInfo(std::vector<HingeInfo>* out) override;
 
     ndk::ScopedAStatus setChargingPolicy(BatteryChargingPolicy in_value) override;
+    ndk::ScopedAStatus setChargeLimit(int32_t in_percent) override;
     ndk::ScopedAStatus getChargingPolicy(BatteryChargingPolicy* out) override;
     ndk::ScopedAStatus getBatteryHealthData(BatteryHealthData* out) override;
 

@@ -256,4 +256,18 @@ interface IHealth {
      */
     HingeInfo[] getHingeInfo();
 
+    /**
+     * Set battery charge limit percentage.
+     *
+     * @param percent the charge limit percentage (e.g. 80 for 80%)
+     * @return If error, return service specific error with code:
+     *         - Return exception with code EX_UNSUPPORTED_OPERATION
+     *           if this property is not supported
+     *         - Return status with code INVALID_OPERATION
+     *           if the operation failed.
+     *         - Return service specific error with code STATUS_UNKNOWN
+     *           for other errors.
+     */
+    void setChargeLimit(int percent);
+
 }

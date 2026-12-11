@@ -50,6 +50,7 @@ interface IHealth {
   android.hardware.health.BatteryChargingPolicy getChargingPolicy();
   android.hardware.health.BatteryHealthData getBatteryHealthData();
   android.hardware.health.HingeInfo[] getHingeInfo();
+  void setChargeLimit(int percent);
   const int STATUS_UNKNOWN = 2;
   const int STATUS_CALLBACK_DIED = 4;
 }
