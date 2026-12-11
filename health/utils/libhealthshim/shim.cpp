@@ -226,6 +226,11 @@ ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
     return ResultToStatus(Result::NOT_SUPPORTED);
 }
 
+ScopedAStatus HealthShim::setChargeLimit(int32_t in_percent) {
+    (void)in_percent;
+    return ResultToStatus(Result::NOT_SUPPORTED);
+}
+
 ScopedAStatus HealthShim::getChargingPolicy(BatteryChargingPolicy* out) {
     *out = static_cast<BatteryChargingPolicy>(0);
     return ResultToStatus(Result::NOT_SUPPORTED);

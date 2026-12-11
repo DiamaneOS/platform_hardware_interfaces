@@ -129,6 +129,11 @@ ndk::ScopedAStatus Health::setChargingPolicy(BatteryChargingPolicy in_value) {
     return ndk::ScopedAStatus::fromExceptionCode(EX_UNSUPPORTED_OPERATION);
 }
 
+ndk::ScopedAStatus Health::setChargeLimit(int32_t in_percent) {
+    (void)in_percent;
+    return ndk::ScopedAStatus::fromExceptionCode(EX_UNSUPPORTED_OPERATION);
+}
+
 ndk::ScopedAStatus Health::getChargingPolicy(BatteryChargingPolicy* out) {
     return GetProperty(&battery_monitor_, ::android::BATTERY_PROP_CHARGING_POLICY,
                        BatteryChargingPolicy::DEFAULT, out);
