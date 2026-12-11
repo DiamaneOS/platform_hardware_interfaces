@@ -47,6 +47,7 @@ class HealthShim : public BnHealth {
     ndk::ScopedAStatus getDiskStats(std::vector<DiskStats>* _aidl_return) override;
     ndk::ScopedAStatus getHealthInfo(HealthInfo* _aidl_return) override;
     ndk::ScopedAStatus setChargingPolicy(BatteryChargingPolicy in_value) override;
+    ndk::ScopedAStatus setChargeLimit(int32_t in_percent) override;
     ndk::ScopedAStatus getChargingPolicy(BatteryChargingPolicy* _aidl_return) override;
     ndk::ScopedAStatus getBatteryHealthData(BatteryHealthData* _aidl_return) override;
 
